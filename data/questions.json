@@ -1,0 +1,329 @@
+[
+  {
+    "id": "rw-01",
+    "section": "reading-writing",
+    "domain": "Information and Ideas",
+    "subtopic": "Central Ideas and Details",
+    "difficulty": "easy",
+    "passage": "Marine biologist Dr. Elena Vasquez spent three years tracking humpback whale migration in the South Pacific. Her team discovered that individual whales return to the same feeding grounds each season, following routes their mothers taught them. This behavior, called site fidelity, suggests that migration knowledge is culturally transmitted rather than purely instinctive.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Humpback whales migrate farther than any other marine mammal.",
+      "Whale migration routes appear to be learned rather than instinctive.",
+      "Dr. Vasquez studied whales for exactly three years.",
+      "Feeding grounds in the South Pacific are shrinking."
+    ],
+    "correctIndex": 1,
+    "explanation": "The passage builds to the claim that site fidelity 'suggests migration knowledge is culturally transmitted rather than purely instinctive'—i.e., learned. Choices A and D introduce facts not supported by the text; C is a supporting detail, not the main idea."
+  },
+  {
+    "id": "rw-02",
+    "section": "reading-writing",
+    "domain": "Craft and Structure",
+    "subtopic": "Words in Context",
+    "difficulty": "medium",
+    "passage": "The novelist's early works were praised for their _______ prose: every sentence stripped to its essential meaning, with no ornamental flourish to distract the reader.",
+    "prompt": "Which choice completes the text with the most logical and precise word?",
+    "choices": [
+      "austere",
+      "verbose",
+      "ambiguous",
+      "florid"
+    ],
+    "correctIndex": 0,
+    "explanation": "The clue 'stripped to its essential meaning, no ornamental flourish' signals spare, plain writing. 'Austere' means severe or plain. 'Verbose' and 'florid' mean wordy/ornate (opposite); 'ambiguous' means unclear, which the context does not support."
+  },
+  {
+    "id": "rw-03",
+    "section": "reading-writing",
+    "domain": "Standard English Conventions",
+    "subtopic": "Subject-Verb Agreement",
+    "difficulty": "easy",
+    "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe collection of rare manuscripts _______ housed in a climate-controlled vault beneath the library.",
+    "choices": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correctIndex": 2,
+    "explanation": "The subject is 'collection' (singular), not 'manuscripts,' which is the object of the preposition 'of.' A singular subject takes the singular verb 'is.'"
+  },
+  {
+    "id": "rw-04",
+    "section": "reading-writing",
+    "domain": "Expression of Ideas",
+    "subtopic": "Transitions",
+    "difficulty": "medium",
+    "passage": "Solar panel efficiency has improved dramatically over the past decade. _______ the cost of installation has fallen by more than 70 percent, making solar power accessible to millions of new households.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Nevertheless,",
+      "Meanwhile,",
+      "In contrast,",
+      "For example,"
+    ],
+    "correctIndex": 1,
+    "explanation": "The two sentences describe parallel positive developments happening in the same period. 'Meanwhile' signals two things occurring together. The others signal contrast (Nevertheless, In contrast) or illustration (For example), which the logic doesn't support."
+  },
+  {
+    "id": "rw-05",
+    "section": "reading-writing",
+    "domain": "Standard English Conventions",
+    "subtopic": "Punctuation (Boundaries)",
+    "difficulty": "hard",
+    "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe committee reviewed three proposals _______ only one met every funding requirement.",
+    "choices": [
+      "; however,",
+      ", however",
+      " however",
+      ", however;"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two independent clauses joined by the conjunctive adverb 'however' require a semicolon before and a comma after: 'proposals; however, only one...'. A comma before 'however' would create a comma splice."
+  },
+  {
+    "id": "rw-06",
+    "section": "reading-writing",
+    "domain": "Information and Ideas",
+    "subtopic": "Command of Evidence",
+    "difficulty": "hard",
+    "passage": "A researcher hypothesized that urban gardens increase pollinator diversity. To test this, she compared insect populations in ten city gardens with those in ten paved lots over one summer.",
+    "prompt": "Which finding, if true, would most directly support the researcher's hypothesis?",
+    "choices": [
+      "The paved lots were warmer on average than the gardens.",
+      "Gardens contained roughly three times as many bee and butterfly species as the paved lots.",
+      "Both gardens and paved lots attracted the same number of houseflies.",
+      "The gardens were more expensive to maintain than expected."
+    ],
+    "correctIndex": 1,
+    "explanation": "The hypothesis is specifically about pollinator diversity. Greater species richness of pollinators (bees, butterflies) in gardens directly supports it. Temperature, houseflies, and cost are irrelevant to pollinator diversity."
+  },
+  {
+    "id": "rw-07",
+    "section": "reading-writing",
+    "domain": "Craft and Structure",
+    "subtopic": "Text Structure and Purpose",
+    "difficulty": "medium",
+    "passage": "Some critics dismiss video games as passive entertainment. Yet designing a competitive strategy game requires players to model an opponent's intentions, weigh probabilities, and revise plans in real time—cognitive work that few passive activities demand.",
+    "prompt": "What is the main purpose of the text?",
+    "choices": [
+      "To argue that video games are more popular than critics admit",
+      "To challenge the view that gaming is a passive activity",
+      "To explain the history of competitive strategy games",
+      "To recommend specific games for skill-building"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text sets up a claim ('critics dismiss games as passive') and rebuts it with evidence of active cognitive work. Its purpose is to challenge that dismissive view. The other options describe things the text does not do."
+  },
+  {
+    "id": "rw-08",
+    "section": "reading-writing",
+    "domain": "Expression of Ideas",
+    "subtopic": "Rhetorical Synthesis",
+    "difficulty": "medium",
+    "passage": "Notes:\n• The 1889 Eiffel Tower was built for the World's Fair.\n• It was intended as a temporary structure.\n• It stands 330 meters tall.\n• Officials planned to dismantle it after 20 years.",
+    "prompt": "The student wants to emphasize that the tower's permanence was unplanned. Which choice best accomplishes this goal?",
+    "choices": [
+      "The Eiffel Tower, standing 330 meters tall, was built in 1889.",
+      "Built for the 1889 World's Fair, the Eiffel Tower was a popular attraction.",
+      "Though officials planned to dismantle it after 20 years, the Eiffel Tower still stands today.",
+      "The Eiffel Tower was constructed for the 1889 World's Fair in Paris."
+    ],
+    "correctIndex": 2,
+    "explanation": "The goal is to stress that permanence was unplanned. Choice C contrasts the plan to dismantle it with its survival, directly conveying the unintended permanence. The others state neutral facts without that emphasis."
+  },
+  {
+    "id": "rw-09",
+    "section": "reading-writing",
+    "domain": "Standard English Conventions",
+    "subtopic": "Pronoun-Antecedent Agreement",
+    "difficulty": "easy",
+    "prompt": "Which choice conforms to the conventions of Standard English?\n\nEach of the researchers submitted _______ final report before the deadline.",
+    "choices": [
+      "their",
+      "our",
+      "his or her",
+      "its"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Each' is singular, so the pronoun should be singular: 'his or her.' In formal SAT convention, 'their' with the singular 'each' is treated as incorrect; 'its' would refer to a thing, not a person."
+  },
+  {
+    "id": "rw-10",
+    "section": "reading-writing",
+    "domain": "Craft and Structure",
+    "subtopic": "Cross-Text Connections",
+    "difficulty": "hard",
+    "passage": "Text 1: Economist Ravi Patel argues that remote work permanently raises productivity by cutting commute time and letting employees work during their peak hours.\n\nText 2: Sociologist Maya Lin counters that productivity gains fade once the novelty wears off, and that lost hallway conversations slow the informal knowledge-sharing teams rely on.",
+    "prompt": "Based on the texts, how would Lin (Text 2) most likely respond to Patel's claim in Text 1?",
+    "choices": [
+      "By agreeing that commute time is the key factor in productivity",
+      "By arguing that early productivity gains may not last and overlook hidden costs",
+      "By denying that remote work affects productivity at all",
+      "By claiming remote work harms employees' peak-hour performance"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lin concedes nothing about permanence: she says gains 'fade' and points to lost informal knowledge-sharing as a hidden cost. Choice B captures both points. C overstates her view; A and D misattribute claims she doesn't make."
+  },
+  {
+    "id": "m-01",
+    "section": "math",
+    "domain": "Algebra",
+    "subtopic": "Linear Equations (one variable)",
+    "difficulty": "easy",
+    "prompt": "If 3x + 7 = 22, what is the value of x?",
+    "choices": [
+      "3",
+      "5",
+      "7",
+      "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "3x + 7 = 22 → 3x = 15 → x = 5."
+  },
+  {
+    "id": "m-02",
+    "section": "math",
+    "domain": "Algebra",
+    "subtopic": "Linear Functions",
+    "difficulty": "easy",
+    "prompt": "A line passes through the points (0, 4) and (2, 10). What is the slope of the line?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slope = (10 − 4) / (2 − 0) = 6/2 = 3."
+  },
+  {
+    "id": "m-03",
+    "section": "math",
+    "domain": "Algebra",
+    "subtopic": "Systems of Linear Equations",
+    "difficulty": "medium",
+    "prompt": "If x + y = 12 and x − y = 4, what is the value of x?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "Add the equations: 2x = 16 → x = 8 (and y = 4)."
+  },
+  {
+    "id": "m-04",
+    "section": "math",
+    "domain": "Advanced Math",
+    "subtopic": "Quadratic Equations",
+    "difficulty": "medium",
+    "prompt": "What are the solutions to x² − 5x + 6 = 0?",
+    "choices": [
+      "x = 1 and x = 6",
+      "x = 2 and x = 3",
+      "x = −2 and x = −3",
+      "x = 5 and x = 6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Factor: (x − 2)(x − 3) = 0, so x = 2 or x = 3. Check: 2 + 3 = 5 and 2·3 = 6."
+  },
+  {
+    "id": "m-05",
+    "section": "math",
+    "domain": "Advanced Math",
+    "subtopic": "Exponent Rules",
+    "difficulty": "medium",
+    "prompt": "If 2^(x) = 32, what is the value of x?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "32 = 2^5, so x = 5."
+  },
+  {
+    "id": "m-06",
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "subtopic": "Percentages",
+    "difficulty": "easy",
+    "prompt": "A jacket originally priced at $80 is discounted by 25%. What is the sale price?",
+    "choices": [
+      "$55",
+      "$60",
+      "$65",
+      "$75"
+    ],
+    "correctIndex": 1,
+    "explanation": "25% of 80 = 20. Sale price = 80 − 20 = $60."
+  },
+  {
+    "id": "m-07",
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "subtopic": "Ratios and Proportions",
+    "difficulty": "medium",
+    "prompt": "A recipe uses flour and sugar in a ratio of 3 : 2. If 15 cups of flour are used, how many cups of sugar are needed?",
+    "choices": [
+      "7",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 : 2 = 15 : s → s = (2/3)·15 = 10 cups of sugar."
+  },
+  {
+    "id": "m-08",
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "subtopic": "Rates",
+    "difficulty": "medium",
+    "prompt": "A car travels 180 miles in 3 hours. At this rate, how far will it travel in 5 hours?",
+    "choices": [
+      "240 miles",
+      "270 miles",
+      "300 miles",
+      "360 miles"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rate = 180/3 = 60 mph. Distance in 5 hours = 60 · 5 = 300 miles."
+  },
+  {
+    "id": "m-09",
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "subtopic": "Right Triangles (Pythagorean)",
+    "difficulty": "medium",
+    "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+    "choices": [
+      "10",
+      "12",
+      "14",
+      "48"
+    ],
+    "correctIndex": 0,
+    "explanation": "By the Pythagorean theorem, c = √(6² + 8²) = √(36 + 64) = √100 = 10."
+  },
+  {
+    "id": "m-10",
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "subtopic": "Circles",
+    "difficulty": "hard",
+    "prompt": "A circle has a circumference of 10π. What is its area?",
+    "choices": [
+      "5π",
+      "10π",
+      "25π",
+      "100π"
+    ],
+    "correctIndex": 2,
+    "explanation": "Circumference 2πr = 10π → r = 5. Area = πr² = π·25 = 25π."
+  }
+]
